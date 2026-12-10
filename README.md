@@ -1,2 +1,2 @@
-# yankee_fork_restoration_effectiveness
-Evaluating Stream Habitat Restoration Effectiveness Using Salmonid Habitat Capacity Models in the Yankee Fork Salmon River, Idaho
+# Evaluating Stream Habitat Restoration Effectiveness Using Salmonid Habitat Capacity Models in the Yankee Fork Salmon River, Idaho
+Data and R scripts supporting the evaluation of stream habitat restoration effectiveness in the Yankee Fork Salmon River, Idaho, using quantile random forest habitat capacity models and before–after–control–impact (BACI and mBACI) analyses for Chinook salmon and steelhead.
