@@ -1,0 +1,76 @@
+Project,Treatment_Site,Category,Variable,Label,N_Pre,N_Post,Mean_Pre,Mean_Post,Change
+Lower Bonanza,1196,Channel morphology,Sin,Sinuosity,4,2,1.07975,1.2355,0.15575000000000006
+Lower Bonanza,1196,Channel morphology,WetBraid,Wetted braidedness,4,2,1,1.2349999999999999,0.23499999999999988
+Lower Bonanza,1196,Channel unit composition,CU_Freq,Channel unit frequency (units/100 m),4,2,2.3274999999999997,3.7205000000000004,1.3930000000000007
+Lower Bonanza,1196,Channel unit composition,FstNT_Freq,Fast-water non-turbulent (units/100 m),4,2,0.83225,0.892,0.05974999999999997
+Lower Bonanza,1196,Channel unit composition,FstTurb_Freq,Fast-water turbulent (units/100 m),4,2,0.909,1.1905000000000001,0.2815000000000001
+Lower Bonanza,1196,Depth,DpthThlwg_Avg,Mean thalweg depth (m),4,2,0.40449999999999997,0.4555,0.051000000000000045
+Lower Bonanza,1196,Depth,PoolResidDpth,Residual pool depth (m),4,2,0.53225,0.523,-0.00924999999999998
+Lower Bonanza,1196,Fish cover and large wood,FishCovSome,Total fish cover (%),4,2,8.71525,20.367,11.651750000000002
+Lower Bonanza,1196,Fish cover and large wood,FishCovLW,Large wood cover (%),4,2,1.17125,6.3115000000000006,5.140250000000001
+Lower Bonanza,1196,Fish cover and large wood,LWFreq_Wet,Large wood frequency (pieces/100 m),4,2,0.23675000000000002,27.265,27.02825
+Lower Bonanza,1196,Substrate composition,SubEstBldr,Boulder (%),4,2,22.77425,20.2825,-2.4917499999999997
+Lower Bonanza,1196,Substrate composition,SubEstCandBldr,Cobble and boulder (%),4,2,60.51475,51.232,-9.28275
+Lower Bonanza,1196,Substrate composition,SubEstCbl,Cobble (%),4,2,37.74075,30.9495,-6.791249999999998
+Lower Bonanza,1196,Substrate composition,SubEstGrvl,Gravel (%),4,2,24.752,40.2525,15.500499999999999
+Lower Bonanza,1196,Substrate composition,SubEstSandFines,Sand and fines (%),4,2,14.10775,8.5205,-5.587249999999999
+Lower Bonanza,595,Channel morphology,Sin,Sinuosity,5,3,1.07,1.3532509363295866,0.28325093632958653
+Lower Bonanza,595,Channel morphology,WetBraid,Wetted braidedness,5,3,1,1,0
+Lower Bonanza,595,Channel unit composition,CU_Freq,Channel unit frequency (units/100 m),5,3,3.3266,3.5926614232209735,0.2660614232209735
+Lower Bonanza,595,Channel unit composition,FstNT_Freq,Fast-water non-turbulent (units/100 m),5,3,1.3578000000000001,1.001998501872659,-0.3558014981273412
+Lower Bonanza,595,Channel unit composition,FstTurb_Freq,Fast-water turbulent (units/100 m),5,3,1.5616,1.4156644194756567,-0.1459355805243434
+Lower Bonanza,595,Depth,DpthThlwg_Avg,Mean thalweg depth (m),5,3,0.4,0.5025001734569653,0.10250017345696527
+Lower Bonanza,595,Depth,PoolResidDpth,Residual pool depth (m),5,3,0.3106,1.0986666666666667,0.7880666666666667
+Lower Bonanza,595,Fish cover and large wood,FishCovSome,Total fish cover (%),5,3,10.1826,14.35623445692884,4.1736344569288395
+Lower Bonanza,595,Fish cover and large wood,FishCovLW,Large wood cover (%),5,3,2.25,13.65823445692884,11.40823445692884
+Lower Bonanza,595,Fish cover and large wood,LWFreq_Wet,Large wood frequency (pieces/100 m),5,3,1.3576,30.492492883895135,29.134892883895134
+Lower Bonanza,595,Substrate composition,SubEstBldr,Boulder (%),5,3,25.175,16.605459925093633,-8.569540074906367
+Lower Bonanza,595,Substrate composition,SubEstCandBldr,Cobble and boulder (%),5,3,50.7894,43.2255415730337,-7.5638584269662985
+Lower Bonanza,595,Substrate composition,SubEstCbl,Cobble (%),5,3,25.6142,26.620081647940065,1.0058816479400647
+Lower Bonanza,595,Substrate composition,SubEstGrvl,Gravel (%),5,3,29.903,28.968750561797766,-0.934249438202233
+Lower Bonanza,595,Substrate composition,SubEstSandFines,Sand and fines (%),5,3,18.189799999999998,27.805874906367034,9.616074906367036
+Lower Bonanza,851,Channel morphology,Sin,Sinuosity,5,2,1.0922,1.074,-0.018199999999999994
+Lower Bonanza,851,Channel morphology,WetBraid,Wetted braidedness,5,2,1,1,0
+Lower Bonanza,851,Channel unit composition,CU_Freq,Channel unit frequency (units/100 m),5,2,2.4576000000000002,2.2249999999999996,-0.23260000000000058
+Lower Bonanza,851,Channel unit composition,FstNT_Freq,Fast-water non-turbulent (units/100 m),5,2,0.8878,1.0265,0.13869999999999993
+Lower Bonanza,851,Channel unit composition,FstTurb_Freq,Fast-water turbulent (units/100 m),5,2,1.0922,0.6845000000000001,-0.40769999999999995
+Lower Bonanza,851,Depth,DpthThlwg_Avg,Mean thalweg depth (m),5,2,0.3984,0.375,-0.023399999999999976
+Lower Bonanza,851,Depth,PoolResidDpth,Residual pool depth (m),5,2,0.3908,0.2845,-0.1063
+Lower Bonanza,851,Fish cover and large wood,FishCovSome,Total fish cover (%),5,2,10.737,8.222,-2.5150000000000006
+Lower Bonanza,851,Fish cover and large wood,FishCovLW,Large wood cover (%),5,2,1.948,0,-1.948
+Lower Bonanza,851,Fish cover and large wood,LWFreq_Wet,Large wood frequency (pieces/100 m),5,2,0.7498,1.712,0.9621999999999999
+Lower Bonanza,851,Substrate composition,SubEstBldr,Boulder (%),5,2,22.832,22.98,0.1479999999999997
+Lower Bonanza,851,Substrate composition,SubEstCandBldr,Cobble and boulder (%),5,2,49.388,69.92099999999999,20.532999999999994
+Lower Bonanza,851,Substrate composition,SubEstCbl,Cobble (%),5,2,26.556,46.941,20.385
+Lower Bonanza,851,Substrate composition,SubEstGrvl,Gravel (%),5,2,25.82,16.573999999999998,-9.246000000000002
+Lower Bonanza,851,Substrate composition,SubEstSandFines,Sand and fines (%),5,2,19.799799999999998,8.5795,-11.220299999999998
+West Fork Reconnect,1709,Channel morphology,Sin,Sinuosity,3,5,1.053,1.115,0.062000000000000055
+West Fork Reconnect,1709,Channel morphology,WetBraid,Wetted braidedness,3,5,1.0573333333333332,1.0314,-0.02593333333333314
+West Fork Reconnect,1709,Channel unit composition,CU_Freq,Channel unit frequency (units/100 m),3,5,2.509,5.8236,3.3146
+West Fork Reconnect,1709,Channel unit composition,FstNT_Freq,Fast-water non-turbulent (units/100 m),3,5,0.9823333333333334,1.557,0.5746666666666665
+West Fork Reconnect,1709,Channel unit composition,FstTurb_Freq,Fast-water turbulent (units/100 m),3,5,0.8726666666666667,1.2888,0.41613333333333324
+West Fork Reconnect,1709,Depth,DpthThlwg_Avg,Mean thalweg depth (m),3,5,0.376,0.4878,0.11180000000000001
+West Fork Reconnect,1709,Depth,PoolResidDpth,Residual pool depth (m),3,5,0.23533333333333334,0.36260000000000003,0.1272666666666667
+West Fork Reconnect,1709,Fish cover and large wood,FishCovSome,Total fish cover (%),3,5,7.313666666666666,18.7464,11.432733333333335
+West Fork Reconnect,1709,Fish cover and large wood,FishCovLW,Large wood cover (%),3,5,1.6666666666666667,11.0216,9.354933333333333
+West Fork Reconnect,1709,Fish cover and large wood,LWFreq_Wet,Large wood frequency (pieces/100 m),3,5,0.32666666666666666,21.982,21.65533333333333
+West Fork Reconnect,1709,Substrate composition,SubEstBldr,Boulder (%),3,5,13.507333333333332,5.2322,-8.275133333333333
+West Fork Reconnect,1709,Substrate composition,SubEstCandBldr,Cobble and boulder (%),3,5,45.698,24.9002,-20.7978
+West Fork Reconnect,1709,Substrate composition,SubEstCbl,Cobble (%),3,5,32.190666666666665,19.668,-12.522666666666666
+West Fork Reconnect,1709,Substrate composition,SubEstGrvl,Gravel (%),3,5,33.678333333333335,33.996,0.31766666666666765
+West Fork Reconnect,1709,Substrate composition,SubEstSandFines,Sand and fines (%),3,5,20.62333333333333,40.967800000000004,20.344466666666673
+Anchored Wood,2166,Channel morphology,Sin,Sinuosity,2,4,1.068,1.06,-0.008000000000000007
+Anchored Wood,2166,Channel morphology,WetBraid,Wetted braidedness,2,4,1,1,0
+Anchored Wood,2166,Channel unit composition,CU_Freq,Channel unit frequency (units/100 m),2,4,2.433,2.83675,0.40375000000000005
+Anchored Wood,2166,Channel unit composition,FstNT_Freq,Fast-water non-turbulent (units/100 m),2,4,0.5405,1.14825,0.60775
+Anchored Wood,2166,Channel unit composition,FstTurb_Freq,Fast-water turbulent (units/100 m),2,4,1.3525,1.081,-0.2715000000000001
+Anchored Wood,2166,Depth,DpthThlwg_Avg,Mean thalweg depth (m),2,4,0.4255,0.4335,0.008000000000000007
+Anchored Wood,2166,Depth,PoolResidDpth,Residual pool depth (m),2,4,0.27749999999999997,0.33875,0.06125000000000003
+Anchored Wood,2166,Fish cover and large wood,FishCovSome,Total fish cover (%),2,4,3.09,9.007249999999999,5.917249999999999
+Anchored Wood,2166,Fish cover and large wood,FishCovLW,Large wood cover (%),2,4,0.458,4.55,4.092
+Anchored Wood,2166,Fish cover and large wood,LWFreq_Wet,Large wood frequency (pieces/100 m),2,4,1.3525,14.007249999999999,12.65475
+Anchored Wood,2166,Substrate composition,SubEstBldr,Boulder (%),2,4,28.121499999999997,30.022750000000002,1.9012500000000045
+Anchored Wood,2166,Substrate composition,SubEstCandBldr,Cobble and boulder (%),2,4,61.783,57.058,-4.725000000000001
+Anchored Wood,2166,Substrate composition,SubEstCbl,Cobble (%),2,4,33.661500000000004,27.034750000000003,-6.626750000000001
+Anchored Wood,2166,Substrate composition,SubEstGrvl,Gravel (%),2,4,25.768,27.57675,1.8087499999999999
+Anchored Wood,2166,Substrate composition,SubEstSandFines,Sand and fines (%),2,4,10.602,13.96675,3.364749999999999
