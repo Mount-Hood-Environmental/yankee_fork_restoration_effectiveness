@@ -506,6 +506,40 @@ write_csv(
   )
 )
 
+# Table S1: descriptive habitat capacity statistics ------------------------
+
+capacity_summary <- capacity %>%
+  select(Site_abb, Year, species, lifestage, metric, value) %>%
+  filter(!is.na(value)) %>%
+  distinct()
+
+stopifnot(
+  !anyDuplicated(
+    capacity_summary[c("Site_abb", "Year", "species", "lifestage")]
+  ),
+  nrow(capacity_summary) == 360
+)
+
+table_S1 <- capacity_summary %>%
+  group_by(species, lifestage, metric) %>%
+  summarise(
+    n = n(),
+    Median = median(value),
+    Q25 = quantile(value, 0.25),
+    Q75 = quantile(value, 0.75),
+    Min = min(value),
+    Max = max(value),
+    .groups = "drop"
+  ) %>%
+  arrange(species, lifestage)
+
+write_csv(
+  table_S1,
+  here("outputs", "tables", "Table_S1.csv")
+)
+
+print(table_S1)
+
 
 # 6. Figure 3: physical habitat responses ---------------------------------
 # Descriptive changes in mean habitat conditions at treatment sites.

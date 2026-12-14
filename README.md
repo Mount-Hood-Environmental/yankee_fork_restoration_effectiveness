@@ -14,10 +14,11 @@ Oldemeyer et al. (in preparation). *Integrating habitat capacity models into bef
 
 ## Data
 
-The following datasets are provided in the `data/` directory:
+The following files are provided in the `data/` directory:
 
 - `Capacity_BACI.csv` — Habitat capacity estimates and physical habitat characteristics for treatment sites evaluated using single-control BACI analyses.
 - `Capacity_mBACI.csv` — Habitat capacity estimates and physical habitat characteristics for treatment sites evaluated using multiple-control BACI analyses.
+- `Data_Dictionary.csv` — Variable definitions, measurement units, and descriptions of the fields included in both habitat capacity datasets.
 
 Datasets are organized in long format, with individual records representing species- and life-stage-specific habitat capacity estimates for each monitoring site and survey year within the corresponding treatment site analysis. Control site observations may occur in multiple treatment site analyses.
 

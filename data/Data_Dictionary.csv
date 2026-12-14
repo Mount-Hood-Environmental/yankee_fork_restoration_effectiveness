@@ -1,0 +1,30 @@
+Variable,Type,Units_or_Values,Description
+Project,character,Lower Bonanza; West Fork Reconnect; Anchored Wood,Restoration project associated with the comparison.
+Treatment_Site,character,1196; 595; 851; 1709; 2166,Unique identifier of the treatment site associated with the BACI or mBACI comparison.
+Site_abb,character,1196; 595; 851; 1709; 2166; 777; 213; 725; 1503,Unique identifier of the habitat monitoring site.
+Year,integer,Calendar year,Year in which habitat monitoring was conducted.
+First_Post_Year,integer,2015; 2016; 2020,First year classified as post-restoration for the associated treatment site.
+treat_control,character,Control; Treatment,Designation of the monitoring site as a control or treatment site within the comparison.
+pre_post,character,pre-restoration; post-restoration,Habitat monitoring period relative to restoration implementation.
+species,character,Chinook; Steelhead,Species for which habitat capacity was estimated: Chinook salmon (Oncorhynchus tshawytscha) or steelhead (Oncorhynchus mykiss).
+lifestage,character,Juvenile Summer; Juvenile Winter; Redds,"Life stage represented by the habitat capacity estimate: juvenile summer rearing, juvenile winter rearing, or spawning."
+metric,character,per_m; per_km,Length-based standardization of habitat capacity. Juvenile rearing capacity is expressed per meter and spawning capacity per kilometer.
+value,numeric,fish/m; redds/km,Habitat capacity estimated using species- and life-stage-specific quantile random forest models. NA indicates that habitat capacity was not estimated.
+Lgth_Wet,numeric,m,Total wetted channel length within the monitoring site.
+Area_Wet,numeric,m2,Total wetted channel area within the monitoring site.
+CU_Freq,numeric,channel units/100 m,Number of channel units per 100 meters.
+FstNT_Freq,numeric,channel units/100 m,Number of fast water non-turbulent channel units per 100 meters.
+FstTurb_Freq,numeric,channel units/100 m,Number of fast water turbulent channel units per 100 meters.
+Sin,numeric,Dimensionless ratio,Ratio of thalweg length to the straight-line distance between the start and end points of the thalweg.
+WetBraid,numeric,Dimensionless ratio,Ratio of the total length of the wetted mainstem channel plus side channels to the length of the mainstem channel.
+FishCovLW,numeric,%,Percent of wetted area that has large woody debris as fish cover.
+FishCovSome,numeric,%,Percent of wetted area with some form of fish cover.
+DpthThlwg_Avg,numeric,m,Average thalweg depth.
+PoolResidDpth,numeric,m,"Average difference between the maximum depth and downstream end depth of all slow water channel units, including pools."
+SubEstBldr,numeric,%,Percent of boulders (256-4000 mm) within the wetted site area.
+SubEstCandBldr,numeric,%,Combined percentage of cobbles and boulders within the wetted site area.
+SubEstCbl,numeric,%,Percent of cobbles (64-256 mm) within the wetted site area.
+SubEstGrvl,numeric,%,Percent of coarse and fine gravel (2-64 mm) within the wetted site area.
+SubEstSandFines,numeric,%,Percent of sand and fine sediment (0.01-2 mm) within the wetted site area.
+LWFreq_Wet,numeric,pieces/100 m,Number of large wood pieces per 100 meters within the wetted channel.
+avg_aug_temp,numeric,degrees C,"Average predicted daily August stream temperature from NorWeST (Northwest Stream Temperature), averaged across the years 2002-2011."

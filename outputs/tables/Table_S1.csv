@@ -1,0 +1,7 @@
+species,lifestage,metric,n,Median,Q25,Q75,Min,Max
+Chinook,Summer rearing,per_m,61,6.096,5.644,7.393,2.151,12.737
+Chinook,Winter rearing,per_m,58,1.07,0.74225,1.65475,0.25,8.809
+Chinook,Spawning,per_km,61,1.882,1.517,2.213,1.194,4.442
+Steelhead,Summer rearing,per_m,61,2.885,2.382,3.345,1.796,6.623
+Steelhead,Winter rearing,per_m,58,2.4265,1.57425,2.9657500000000003,0.744,10.532
+Steelhead,Spawning,per_km,61,1.701,1.314,2.065,1.039,5.117
